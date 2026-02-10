@@ -1,0 +1,21 @@
+{
+  "name": "scottmatthewman-skills",
+  "owner": {
+    "name": "Scott Matthewman",
+    "email": "scott.matthewman@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "rspec-gary",
+      "source": "./skills/rspec-gary",
+      "description": "Use RSpec to test Ruby on Rails applications, favouring readability and maintainability over brevity.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rails-delegated-roles",
+      "source": "./skills/rails-delegated-roles",
+      "description": "Use delegated_type to implement role delegation in Rails applications, with separate models and tables for each role.",
+      "version": "1.0.0"
+    }
+  ]
+}

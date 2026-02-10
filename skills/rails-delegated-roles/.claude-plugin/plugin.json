@@ -1,0 +1,5 @@
+{
+  "name": "rails-delegated-roles",
+  "description": "Use delegated_type to implement role delegation in Rails applications, with separate models and tables for each role.",
+  "version": "1.0.0"
+}

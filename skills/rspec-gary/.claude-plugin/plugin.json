@@ -1,0 +1,5 @@
+{
+  "name": "rspec-gary",
+  "description": "Use RSpec to test Ruby on Rails applications, favouring readability and maintainability over brevity.",
+  "version": "1.0.0"
+}
